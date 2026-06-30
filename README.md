@@ -1,4 +1,4 @@
-# README Onboarding Nội Bộ - Sales Management Mini
+#Sales Management Mini
 ---
 ## 1. Giới thiệu dự án
 
